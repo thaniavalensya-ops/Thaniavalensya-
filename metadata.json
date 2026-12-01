@@ -1,0 +1,6 @@
+{
+  "name": "KOL Analytics",
+  "description": "Platform analitik influencer dan manajemen kampanye KOL dengan validasi akun, filter spam, analisis sentimen lokal, autentisitas audiens, dan penilaian performa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
